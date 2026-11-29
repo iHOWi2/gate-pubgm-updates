@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/iHOWi2/gate-pubgm-updates/main/versions/1.0.0/libgate.so
+https://raw.githubusercontent.com/iHOWi2/gate-pubgm-updates/main/versions/1.0.1/libgate.so
 
 https://github.com/Ardiandri/ZOLOC/raw/refs/heads/main/libBangjo.so
 
