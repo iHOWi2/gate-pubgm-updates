@@ -1,0 +1,6 @@
+*.p12
+*.jks
+*.keystore
+.env
+__pycache__/
+prepared/
